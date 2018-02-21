@@ -1,8 +1,8 @@
-##Introduction
+## Introduction
 
 This guide will take you through creating a git repository, adding a couple of example files, then encrypting some of the files using __git-crypt__.
 
-##Create the git Repository
+## Create the git Repository
 
 _If you already know how to create a git repository then you can skip this section_
 
