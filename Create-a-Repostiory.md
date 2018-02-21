@@ -65,7 +65,7 @@ $ git commit -m "Added .gitattributes for git-crypt"
 The next step is adding a GPG Key into the mix so that we're able to clone this repository else where and work on it, or have someone else work on it, whilst being able to get access to the encrypted files if it is required.
 
 ```shell
-$ git-crypt add-gpg-key 1A43K92C
+$ git-crypt add-gpg-user 1A43K92C
 ```
 
 We have assigned the above GPG Key to have access to our encrypted files. This action automatically does a `git add` and `git commit`, so we don't need to worry about doing that.
