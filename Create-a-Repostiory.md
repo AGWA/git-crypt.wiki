@@ -30,7 +30,7 @@ Now we've got our files sitting there committed and the repository is ready to g
 ```shell
 $ touch myFile.txt mySecret.txt passwords.secure myKeys.secure
 $ git add -A
-$ git commit -a "Added some files"
+$ git commit -m "Added some files"
 ```
 
 ##Setting up git-crypt
