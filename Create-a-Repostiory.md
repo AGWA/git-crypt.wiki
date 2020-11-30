@@ -33,7 +33,7 @@ $ git add -A
 $ git commit -m "Added some files"
 ```
 
-##Setting up git-crypt
+## Setting up git-crypt
 
 We now have a working repository, although we have some _secret_ stuff in there that we require encrypted. First we need to initialize our git repository to use git-crypt
 
